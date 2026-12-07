@@ -119,7 +119,7 @@ vendor-performance-analysis/
   - Bulk Purchase Savings
   - Performance Heatmaps
 
-![Vendor Performance Dashboard](<img width="1022" height="575" alt="Screenshot 2026-12-06 194451" src="https://github.com/user-attachments/assets/09cc33a8-506e-490d-8d8c-8ca05a34b990" />)
+![Vendor Performance Dashboard](images/Screenshot%202026-12-06%20194451.png)
 
 ---
 <h2><a class="anchor" id="how-to-run-this-project"></a>How to Run This Project</h2>
