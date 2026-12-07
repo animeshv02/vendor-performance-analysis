@@ -1,4 +1,3 @@
-
 # 🧾 Vendor Performance Analysis – Retail Inventory & Sales
 
 _Analyzing vendor efficiency and profitability to support strategic purchasing and inventory decisions using SQL, Python, and Power BI._
@@ -120,7 +119,7 @@ vendor-performance-analysis/
   - Bulk Purchase Savings
   - Performance Heatmaps
 
-![Vendor Performance Dashboard](images/dashboard.png)
+![Vendor Performance Dashboard](<img width="1022" height="575" alt="Screenshot 2026-12-06 194451" src="https://github.com/user-attachments/assets/09cc33a8-506e-490d-8d8c-8ca05a34b990" />)
 
 ---
 <h2><a class="anchor" id="how-to-run-this-project"></a>How to Run This Project</h2>
