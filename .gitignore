@@ -1,0 +1,7 @@
+.ipynb_checkpoints
+__pycache__/
+logs/
+data/
+logs/ingestion_db.log
+data/sales.csv
+*.csv
